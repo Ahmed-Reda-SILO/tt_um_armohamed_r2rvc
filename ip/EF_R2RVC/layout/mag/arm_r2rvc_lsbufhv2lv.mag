@@ -1068,5 +1068,5 @@ string FIXED_BBOX 0 0 1712 1628
 string LEFclass CORE
 string LEFsite unithvdbl
 string LEFsymmetry X Y
-string MASKHINTS_HVI 22 34 786 1316
+string MASKHINTS_HVI 22 34 786 1316 -106 -84 400 84 -106 1544 1749 1712
 << end >>

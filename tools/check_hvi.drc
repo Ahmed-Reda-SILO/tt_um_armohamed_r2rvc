@@ -1,0 +1,7 @@
+# Run with: klayout -b -r tools/check_hvi.drc \
+#   -rd gds=gds/tt_um_armohamed_r2rvc.gds -rd report=verification/hvi_width.lyrdb
+# The foundry-requested check from issue #2. No exemptions or waived regions.
+report_path = File.expand_path($report)
+source(File.expand_path($gds))
+report("Foundry HVI minimum width", report_path)
+input(75, 20).width(0.84.um).output("hvi.width", "HVI width < 0.84um")

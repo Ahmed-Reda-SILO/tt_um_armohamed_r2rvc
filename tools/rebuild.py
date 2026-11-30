@@ -26,6 +26,8 @@ def main():
         run(cmd,log,extra)
     mtcl('export_core.tcl','export_core.log')
     run(['python3',ROOT/'tools/build_wrapper.py'],'build_wrapper.log')
+    run(['python3',ROOT/'tools/check_hvi.py',ROOT/f'gds/{TOP}.gds',
+         '--report',ROOT/'verification/hvi_width.json'],'hvi_width.log')
     run(['python3',ROOT/'tools/check_wrapper_connectivity.py'],'connectivity.log')
     mtcl('extract_and_drc.tcl','extract_and_drc.log')
     for n in ['core_native_drc.txt','magic_drc.txt']:
